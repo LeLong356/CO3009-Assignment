@@ -21,3 +21,4 @@ void board_lamps(uint8_t a,uint8_t b){
 }
 int bus_write(uint8_t a,const uint8_t *p,unsigned n){return HAL_I2C_Master_Transmit(&hi2c1,a<<1,(uint8_t*)p,n,4)==HAL_OK;}
 int bus_read(uint8_t a,uint8_t *p,unsigned n){return HAL_I2C_Master_Receive(&hi2c1,a<<1,p,n,4)==HAL_OK;}
+ 

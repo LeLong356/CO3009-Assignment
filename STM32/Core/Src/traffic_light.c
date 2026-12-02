@@ -5,3 +5,4 @@ void traffic_show(Phase p){
     if((unsigned)p>4)p=BOTH_RED;
     phase=p;board_lamps(pair[p][0],pair[p][1]);
 }
+ 

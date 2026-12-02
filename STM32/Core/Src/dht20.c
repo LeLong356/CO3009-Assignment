@@ -40,7 +40,7 @@ void dht20_run(void){
             rh10=(h*1000u+524288u)>>20;temp10=(int)((c*2000u+524288u)>>20)-500;
             climate_valid=1;reading=0;next=t+200;return;
         }
-    }
+    } 
 failed:
     climate_valid=0;reading=0;init_state=CHECK;next=t+200;
 }
