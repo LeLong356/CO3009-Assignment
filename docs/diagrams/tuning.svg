@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="240" viewBox="0 0 1100 240">
+<rect width="1100" height="240" fill="white"/>
+<text x="30" y="35" font-family="Arial" font-size="24">Timing adjustment</text>
+<rect x="25" y="75" width="170" height="65" rx="8" fill="#eef4fa" stroke="#203750"/>
+<text x="110" y="113" text-anchor="middle" font-family="Arial" font-size="17">Red duration</text>
+<text x="215" y="111" text-anchor="middle" font-size="24">&#8594;</text>
+<text x="195" y="66" font-family="Arial" font-size="11">NEXT</text>
+<rect x="240" y="75" width="170" height="65" rx="8" fill="#eef4fa" stroke="#203750"/>
+<text x="325" y="113" text-anchor="middle" font-family="Arial" font-size="17">Green duration</text>
+<text x="430" y="111" text-anchor="middle" font-size="24">&#8594;</text>
+<text x="410" y="66" font-family="Arial" font-size="11">NEXT</text>
+<rect x="455" y="75" width="170" height="65" rx="8" fill="#eef4fa" stroke="#203750"/>
+<text x="540" y="113" text-anchor="middle" font-family="Arial" font-size="17">Amber duration</text>
+<text x="25" y="195" font-family="Arial" font-size="16">NEXT wraps to red. PLUS/MINUS clamp at 1-99 s. Both roads remain red.</text>
+</svg>

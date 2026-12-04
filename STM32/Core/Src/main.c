@@ -22,6 +22,10 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "tasks.h"
+#include "bringup.h"
+#include "board_config.h"
+#include "scheduler.h"
 
 /* USER CODE END Includes */
 
@@ -97,6 +101,12 @@ int main(void)
   MX_I2C1_Init();
   MX_TIM2_Init();
   /* USER CODE BEGIN 2 */
+#if BOARD_BRINGUP
+  bringup_start();
+#else
+  tasks_start();
+#endif
+  if (HAL_TIM_Base_Start_IT(&htim2) != HAL_OK) Error_Handler();
 
   /* USER CODE END 2 */
 
@@ -107,6 +117,7 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+    SCH_Dispatch_Tasks();
   }
   /* USER CODE END 3 */
 }
@@ -323,6 +334,9 @@ static void MX_GPIO_Init(void)
 }
 
 /* USER CODE BEGIN 4 */
+void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim){
+  if(htim->Instance == TIM2) SCH_Update();
+}
 
 /* USER CODE END 4 */
 
